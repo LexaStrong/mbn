@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" width="480" height="580">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="rgba(212,160,82,0.15)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="580" rx="28" fill="url(#bg)"/>
+  <rect width="480" height="580" rx="28" fill="url(#glow)"/>
+  <!-- Silhouette -->
+  <circle cx="240" cy="200" r="80" fill="#2a2a4a"/>
+  <ellipse cx="240" cy="390" rx="120" ry="140" fill="#2a2a4a"/>
+  <!-- Initials -->
+  <text x="240" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#d4a052" opacity="0.8">MBN</text>
+  <text x="240" y="530" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#666" letter-spacing="2">PROF. MICHAEL BOADI NYAMEKYE</text>
+</svg>

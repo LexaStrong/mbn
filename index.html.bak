@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description"
+        content="Prof. Michael Boadi Nyamekye — Founder of The Maker's House Chapel International, Senior Lecturer, Business Leader, and Scholar. Discover his life of purpose and impact.">
+    <meta name="keywords"
+        content="Michael Boadi Nyamekye, Maker's House Chapel, Ghana, Professor, Scholar, Pastor, UPSA, Marketing Expert, BN Holdings">
+    <meta name="author" content="Prof. Michael Boadi Nyamekye">
+    
+    <!-- Theme Color for mobile browsers -->
+    <meta name="theme-color" content="#0a0a0a">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://michaelboadinyamekye.com/">
+    <meta property="og:title" content="Prof. Michael Boadi Nyamekye | Founder · Scholar · Leader">
+    <meta property="og:description" content="Explore the journey of Prof. Michael Boadi Nyamekye — a bridge between academia, ministry, and business.">
+    <meta property="og:image" content="assets/hero-portrait.svg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://michaelboadinyamekye.com/">
+    <meta property="twitter:title" content="Prof. Michael Boadi Nyamekye | Founder · Scholar · Leader">
+    <meta property="twitter:description" content="Explore the journey of Prof. Michael Boadi Nyamekye — a bridge between academia, ministry, and business.">
+    <meta property="twitter:image" content="assets/hero-portrait.svg">
+
+    <title>Prof. Michael Boadi Nyamekye | Founder · Scholar · Leader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+</head>
+
+<body>
+
+    <!-- ======== NAVIGATION ======== -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">Prof. <span>MBN</span></a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="videos.html">Videos</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+
+            <div class="hero-content">
+                <p class="hero-tag">Founder · Scholar · Leader</p>
+                <h1 class="hero-name">
+                    Michael<br>
+                    <span class="highlight">Boadi Nyamekye</span>
+                </h1>
+                <p class="hero-subtitle">Ph.D. · Senior Lecturer · General Overseer</p>
+                <p class="hero-desc">
+                    Founder of The Maker's House Chapel International—one of the fastest-growing churches in Ghana.
+                    A senior marketing scholar at the University of Professional Studies, Accra, with nearly three
+                    decades
+                    of pastoral ministry, academic excellence, and transformative leadership.
+                </p>
+                <div class="hero-socials">
+                    <!-- YouTube -->
+                    <a href="https://www.youtube.com/@TheMakersHouseChapelInternational" target="_blank" rel="noopener"
+                        class="social-btn" title="YouTube">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" />
+                            <path fill="#0a0a0a" d="M9.545 15.568V8.432L15.818 12z" />
+                        </svg>
+                    </a>
+                    <!-- Facebook -->
+                    <a href="https://web.facebook.com/drmichaelboadinyamekye" target="_blank" rel="noopener"
+                        class="social-btn" title="Facebook">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/michaelboadinyamekye/" target="_blank" rel="noopener"
+                        class="social-btn" title="Instagram">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                        </svg>
+                    </a>
+                    <!-- Twitter / X -->
+                    <a href="https://x.com/pastornyamekye" target="_blank" rel="noopener" class="social-btn"
+                        title="X (Twitter)">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="assets/hero-portrait.svg" alt="Prof. Michael Boadi Nyamekye" class="hero-image">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======== STATS ======== -->
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <h4>30+</h4>
+                <p>Years in Ministry</p>
+            </div>
+            <div class="stat-item reveal">
+                <h4>2</h4>
+                <p>PhD Degrees</p>
+            </div>
+            <div class="stat-item reveal">
+                <h4>1000+</h4>
+                <p>Lives Transformed</p>
+            </div>
+            <div class="stat-item reveal">
+                <h4>2013</h4>
+                <p>TMHCI Founded</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======== PORTFOLIO / HIGHLIGHTS ======== -->
+    <section class="section" id="portfolio">
+        <div class="section-header reveal">
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">A Life of Purpose & Impact</h2>
+            <p class="section-desc">Bridging the worlds of academia, ministry, and business with unwavering commitment
+                to excellence.</p>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="highlights-grid">
+
+            <div class="highlight-card reveal">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 3L1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
+                    </svg>
+                </div>
+                <h3>Academic Excellence</h3>
+                <p>Senior Lecturer of Marketing at the University of Professional Studies, Accra. Holds two PhDs in
+                    Business Administration and Marketing from the University of Ghana Business School, an MPhil in
+                    Marketing, and an MBA.</p>
+            </div>
+
+            <div class="highlight-card reveal">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M17.997 18h-11.995l-.002-.623c0-1.259.1-1.986 1.588-2.33 1.684-.389 3.344-.736 2.545-2.209-2.366-4.363-.674-6.838 1.866-6.838 2.491 0 4.226 2.383 1.866 6.839-.775 1.464.826 1.812 2.545 2.209 1.49.344 1.589 1.072 1.589 2.333l-.002.619z" />
+                    </svg>
+                </div>
+                <h3>Pastoral Ministry</h3>
+                <p>Founder and General Overseer of The Maker's House Chapel International (TMHCI), one of Ghana's
+                    fastest-growing churches since its establishment in 2013. Nearly three decades of dedicated pastoral
+                    service.</p>
+            </div>
+
+            <div class="highlight-card reveal">
+                <div class="highlight-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
+                    </svg>
+                </div>
+                <h3>Business & Leadership</h3>
+                <p>President of BN Holdings. Serves on the boards of multiple companies, provides strategic consultancy,
+                    and is widely recognized as a consummate marketing expert and trained pilot.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======== ACHIEVEMENTS ======== -->
+    <section class="section" id="achievements" style="background: var(--bg-secondary);">
+        <div class="section-header reveal">
+            <span class="section-tag">Credentials</span>
+            <h2 class="section-title">Education & Milestones</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="achievements-grid">
+
+            <div class="achievement-card reveal">
+                <span class="achievement-number">01</span>
+                <div class="achievement-content">
+                    <h4>PhD in Business Administration</h4>
+                    <p>University of Ghana Business School — Specializing in strategic marketing and corporate
+                        leadership.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card reveal">
+                <span class="achievement-number">02</span>
+                <div class="achievement-content">
+                    <h4>PhD in Marketing</h4>
+                    <p>University of Ghana Business School — Advanced research in consumer behavior and market dynamics.
+                    </p>
+                </div>
+            </div>
+
+            <div class="achievement-card reveal">
+                <span class="achievement-number">03</span>
+                <div class="achievement-content">
+                    <h4>MPhil in Marketing & MBA</h4>
+                    <p>Comprehensive postgraduate study in marketing strategy and business management.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card reveal">
+                <span class="achievement-number">04</span>
+                <div class="achievement-content">
+                    <h4>Bachelor of Management Studies</h4>
+                    <p>University of Cape Coast — Foundation in management and organizational studies.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card reveal">
+                <span class="achievement-number">05</span>
+                <div class="achievement-content">
+                    <h4>Founded TMHCI (2013)</h4>
+                    <p>Established The Maker's House Chapel International, which has grown into one of the
+                        fastest-growing churches in Ghana.</p>
+                </div>
+            </div>
+
+            <div class="achievement-card reveal">
+                <span class="achievement-number">06</span>
+                <div class="achievement-content">
+                    <h4>Public Thought Leader</h4>
+                    <p>Frequent speaker on radio and television, known for deep insights on social, religious, national,
+                        and economic issues.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer">
+        <div class="footer-socials">
+            <a href="https://www.youtube.com/@TheMakersHouseChapelInternational" target="_blank" rel="noopener"
+                class="social-btn" title="YouTube">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" />
+                    <path fill="#0a0a0a" d="M9.545 15.568V8.432L15.818 12z" />
+                </svg>
+            </a>
+            <a href="https://web.facebook.com/drmichaelboadinyamekye" target="_blank" rel="noopener" class="social-btn"
+                title="Facebook">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+            </a>
+            <a href="https://www.instagram.com/michaelboadinyamekye/" target="_blank" rel="noopener" class="social-btn"
+                title="Instagram">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                </svg>
+            </a>
+        </div>
+        <p class="footer-text">&copy; 2026 Prof. Michael Boadi Nyamekye. All rights reserved. |
+            <a href="https://themakershouse.org" target="_blank" rel="noopener">TMHCI</a> |
+            <a href="admin.html" style="opacity: 0.3;">Admin</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

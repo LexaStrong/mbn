@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Prof. Michael Boadi Nyamekye</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-page">
+
+    <!-- ======== NAVIGATION ======== -->
+    <nav class="navbar scrolled">
+        <a href="index.html" class="nav-brand">Prof. <span>MBN</span> Admin</a>
+        <div class="nav-links">
+            <div id="adminUserInfo" class="admin-user-info" style="display: none; align-items: center; gap: 1rem;">
+                <span id="userEmail" style="font-size: 0.85rem; color: var(--text-muted);"></span>
+                <button id="logoutBtn" class="action-btn" style="border-color: #ff4d4d; color: #ff4d4d;">Logout</button>
+            </div>
+            <a href="blog.html">View Blog</a>
+            <a href="index.html">Main Site</a>
+        </div>
+    </nav>
+
+    <main class="admin-container">
+        <div class="admin-header">
+            <div>
+                <span class="section-tag">Management</span>
+                <h1>Blog Posts</h1>
+            </div>
+            <button class="admin-btn" id="newPostBtn">+ New Post</button>
+        </div>
+
+        <div class="admin-table-container">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="adminPostsTable">
+                    <!-- Table rows injected by script.js -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- ======== LOGIN OVERLAY ======== -->
+    <div class="login-overlay" id="loginOverlay">
+        <div class="login-card">
+            <span class="section-tag">Restricted Access</span>
+            <h2>Admin Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required placeholder="admin@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="admin-btn" style="width: 100%;">Sign In</button>
+                <div id="loginStatus" class="login-status"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ======== MODAL FOR ADD/EDIT ======== -->
+    <div class="modal" id="postModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Create New Post</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <form id="postForm">
+                <input type="hidden" id="postId">
+                <div class="form-group">
+                    <label for="title">Post Title</label>
+                    <input type="text" id="title" required placeholder="Enter post title...">
+                </div>
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="Leadership">Leadership</option>
+                        <option value="Academic">Academic</option>
+                        <option value="Ministry">Ministry</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="imageUrl">Image URL (Optional)</label>
+                    <input type="url" id="imageUrl" placeholder="HTTPS image link...">
+                </div>
+                <div class="form-group">
+                    <label for="imageFile">Upload Image (Recommended)</label>
+                    <input type="file" id="imageFile" accept="image/*">
+                    <div id="uploadStatus" class="login-status" style="color: var(--accent); text-align: left; margin-top: 0.5rem; display: none;">Uploading... 0%</div>
+                </div>
+                <div class="form-group">
+                    <label for="excerpt">Excerpt</label>
+                    <textarea id="excerpt" required placeholder="Short summary for the listing page..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="content">Full Content (Markdown/HTML)</label>
+                    <textarea id="content" required placeholder="The full article body..."></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                    <button type="submit" class="admin-btn" style="flex: 1;">Save Post</button>
+                    <button type="button" class="admin-btn cancel-modal" style="flex: 1; background: var(--bg-glass); color: var(--text-primary);">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
